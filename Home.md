@@ -8,7 +8,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 **IMPORTANT COVID-19 INFORMATION** 
 > * Please read this plan for running the class in the age of COVID-19 ***before showing up in class***. 
 >   - [Link to **IMPORTANT COVID-19 INFORMATION** here](https://nbviewer.jupyter.org/github/SocialComplexityLab/socialgraphs2020/blob/master/lectures/COVID-update-1.ipynb).
-
+---
 **Exercises**
 
 * **[Before week 1](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/master/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
