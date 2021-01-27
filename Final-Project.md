@@ -9,9 +9,9 @@ Watch a video overview of the project here
 
 [![Video](https://img.youtube.com/vi/cynJeZN9vvM/0.jpg)](https://www.youtube.com/watch?v=cynJeZN9vvM)
 
-Now let's get down to business with more details in writing. This year there are two options
+Now let's get down to business with more details in writing. 
 
-### Option 1: City Data
+### City Data
 
 Previously, I've limited the projects to be about **city data**, and I still think that's a great choice of data source to work on. Check out some city datasets below. 
 
@@ -26,13 +26,10 @@ For inspiration for what to do with data like this, I recommend you sit down and
 
 **Check out [**this podcast**](http://datastori.es/66-iquantnyc/) for inspiration**. It's a 40 minute listen, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
-
 **Summary of Overview**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using D3 visualizations (and whichever other tools you need). So it's not just cool data viz, it's:
 * Data analysis and understanding, then
 * Using narrative data viz to communicate what you're learned.
 
-### Option 2: COVID-19 data
-We're all thinking about it. Corona virus. There is lots of open data about it. Your visualizations might help the world. So ***of course*** you can also work on any aspect of data associated with COVID-19. And it's a natural thing to combine this with city data in many cases.
 
 ## Project Assignment A 
 
