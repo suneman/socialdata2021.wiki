@@ -8,7 +8,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 ## IMPORTANT COVID-19 INFORMATION
 
 ---
-> * Please read this plan for running the class in the age of COVID-19 ***before showing up in class***. 
+> * Please read this plan for running the class in the age of COVID-19 ***before our first class***. 
 >   - [Link to **IMPORTANT COVID-19 INFORMATION** here](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/main/lectures/COVID-update-1.ipynb).
 ---
 
