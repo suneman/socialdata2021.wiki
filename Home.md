@@ -1,4 +1,4 @@
-**Intro**
+## Intro
 
 Welcome to the wiki for the course [_Social data analysis and visualization_ (02806)](https://kurser.dtu.dk/course/2020-2021/02806) offered by the [Technical University of Denmark](http://www.dtu.dk). This is the main page, where you can access the weekly exercises. If you take a look in the side-bar, you can read about the administrative details (including a very useful course overview), assignments, books, and more.
 
@@ -11,7 +11,8 @@ The class is taught flipped classroom style, where the the lecture and homework 
 > * Please read this plan for running the class in the age of COVID-19 ***before showing up in class***. 
 >   - [Link to **IMPORTANT COVID-19 INFORMATION** here](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/main/lectures/COVID-update-1.ipynb).
 ---
-**Exercises**
+
+## Exercises
 
 * **[Before week 1: Info](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
 
