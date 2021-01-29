@@ -4,8 +4,9 @@ Welcome to the wiki for the course [_Social data analysis and visualization_ (02
 
 The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the first lecture to learn more.
 
+
+** IMPORTANT COVID-19 INFORMATION
 ---
-**IMPORTANT COVID-19 INFORMATION** 
 > * Please read this plan for running the class in the age of COVID-19 ***before showing up in class***. 
 >   - [Link to **IMPORTANT COVID-19 INFORMATION** here](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/main/lectures/COVID-update-1.ipynb).
 ---
