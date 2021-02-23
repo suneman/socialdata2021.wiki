@@ -14,6 +14,9 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 ## Assignments:
 * **Assignment 1**: https://github.com/suneman/socialdata2021/blob/main/assignments/Assignment1.ipynb
+  * Read more about the assignment [here](https://github.com/suneman/socialdata2021/wiki/Assignment-1-and-2).
+  * Info on due-date, peergrade, etc can be found in the assignment itself.
+  
 
 ## Exercises
 
