@@ -33,4 +33,4 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * The notebook is designed to contain your code, so **do** include it. But do keep it short & neat (minimize long outputs, etc)
 * Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, etc.
 * Make sure that you use references when they're needed and follow academic standards.
-* Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
+* Be precise, write as objectively as possible - if you make an observation, support it with data.
