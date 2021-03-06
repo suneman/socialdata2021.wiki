@@ -43,3 +43,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * **[Week 5: More plotting, linear regression](https://github.com/suneman/socialdata2021/blob/main/lectures/Week5.ipynb)**. This lecture features more lecturing (and a cool bonus video). Then we get into exploring data with two variables, something which we'll read about (see blow). Then we do logarithmic plots and have lots of fun with linear regression and the associated math.
   - Reading: DAOST Chapter 3. To find the text, you will need to go to DTU Learn. It's under "Course content"  → "Lecture 5 reading".
+
+* [Week 6: Quick intro to machine learning](https://github.com/suneman/socialdata2021/blob/master/lectures/Week6.ipynb). Today we catch everyone up on machine learning. That means a lot of material to get through, lots of videos, lots of reading, lots of exercises. But it will pay in terms of skills to analyze data and create amazing data visualizations. Here's the structure: We will learn about machine learning in general. Then we will play with `sklearn`, then we will learn the about KNN and solve a KNN exercise. Then we will rest. (And if nbviewer works, you can find the exercises [here](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/master/lectures/Week6.ipynb).)
+  - Reading: *Data Science from Scratch* chapter 11,12,17. (get the files on DTU Learn)
+  
