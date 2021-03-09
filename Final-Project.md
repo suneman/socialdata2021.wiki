@@ -31,17 +31,18 @@ For inspiration for what to do with data like this, I recommend you sit down and
 * Using narrative data viz to communicate what you're learned.
 
 
-## Project Assignment A 
+## Project Assignment A: "The pitch"
 
-The first part of the final project is an **2 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
+The first part of the final project is an **1 minute movie**, which should quickly pitch the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
-* An explanation of the central idea behind your final project (what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
+* An explanation of the central idea behind your final project, e.g. think about questions such as
+  - What is the idea? 
+  - Which datasets do you need to explore the idea?,
+  - Why is it interesting?
 * A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, D3, anything.). 
 * Make sure you answer the questions
   - What genre is it? (for *Genres*, see section 4.3 of the Segel and Heer paper)
   - Why is that genre right for telling the story you want to communicate with the data
-* An outline on the elements you'll need to get to your goal. 
-* The implementation plan. 
 * A walk-through of your preliminary data-analysis, addressing
   - What is the total size of your data? (MB, number of rows, number of variables, etc)
   - What are other properties? (What is the date range? Is is it geo-data?, then a quick plot of locations, etc.)
@@ -49,13 +50,13 @@ The first part of the final project is an **2 minute movie**, which should expla
 
 But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
-(The maximum length is 2 minutes, but its OK if the movie is shorter.)
+**Important**: The maximum length is **1 minute**, so you will need to be disciplined & speedy about what you put in there. Movies longer than 1 minute will be stopped at the 1 minute mark!
 
 > Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) or another video hosting site (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
 
-## Project Assignment B
+## Project Assignment B: "The Viz and the Notebook"
 
 The deliverables for the Final project are
 
@@ -73,7 +74,6 @@ The idea is that you can create much more complex, dynamic and interactive analy
 ##### More about the website
 
 The main point of the website  is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the details in the explainer notebook (the purpose of the explainer notebook is to provide additional details for interested/scientific readers). 
-
 
 
 ##### More on the explainer notebook
