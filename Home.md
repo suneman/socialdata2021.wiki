@@ -46,4 +46,11 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * **[Week 6: Quick intro to machine learning](https://github.com/suneman/socialdata2021/blob/master/lectures/Week6.ipynb)**. Today we catch everyone up on machine learning. That means a lot of material to get through, lots of videos, lots of reading, lots of exercises. But it will pay in terms of skills to analyze data and create amazing data visualizations. Here's the structure: We will learn about machine learning in general. Then we will play with `sklearn`, then we will learn the about KNN and solve a KNN exercise. Then we will rest. And if NBviewer works, you can find the exercises [here](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/master/lectures/Week6.ipynb).
   - Reading: *Data Science from Scratch* chapter 11 and 12 (get the files on DTU Learn under "Lecture 6 reading").
+
+
+
+* **[Week 7: More machine learning](https://github.com/suneman/socialdata2021/blob/master/lectures/Week7.ipynb)**. Today we continue working with machine learning. The purpose of our exercises to day is to show you that amazing things can happen when we **combine data sources**. So we'll add weather data to our crime dataset for new insights. On the reading and video front, we'll prep for next week when we finish off by looking into explanatory data visualization. And if NBviewer works, you can also find the exercises [here](https://nbviewer.jupyter.org/github/suneman/socialdata2021/blob/master/lectures/Week7.ipynb).
+  - Reading: A [fantastic visual explanation](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) of decision trees.
+  - Reading: *Data Science from Scratch* chapter 17. (PDF on DTU Learn)
+  - Reading: Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3.
   
