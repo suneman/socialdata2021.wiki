@@ -7,7 +7,7 @@ The point of the Project Assignments is to try out the skills you've learned in 
 
 Watch a video overview of the project here (from 2020, new one will arrive in due time)
 
-[![Video](https://img.youtube.com/vi/cynJeZN9vvM/0.jpg)](https://www.youtube.com/watch?v=cynJeZN9vvM)
+[![Video](https://img.youtube.com/vi/l8yah1L-mh0/0.jpg)](https://www.youtube.com/watch?v=l8yah1L-mh0)
 
 Now let's get down to business with more details in writing. 
 
