@@ -53,4 +53,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading: A [fantastic visual explanation](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) of decision trees.
   - Reading: *Data Science from Scratch* chapter 17. (PDF on DTU Learn)
   - Reading: Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3.
-  
+
+
+* [Week 8: Webpage & interactive visualizations with Bokeh](https://github.com/suneman/socialdata2021/blob/master/lectures/Week8.ipynb). Today we explore tools for explanatory data visualization. We read more about narrative data visualization, create an interactive data visualization using Bokeh, and set up a web-page. 
+  - Reading. Edward Segel and Jeffrey Heer. [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 4-5.
