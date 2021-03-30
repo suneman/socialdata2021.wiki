@@ -1,4 +1,4 @@
-Inspired by other courses and requests from you guys, here are some general feedback, based on your answers to Assignment 1.
+Inspired by other courses and requests from you guys, here are some general tips, based on your answers to Assignment 1.
 
 * Make sure you comment on **all** your figures and explain which information you're able to extract from them *even if it's not explicitly asked*. 
 * Don’t simply state what you see. The questions are an invitation for you to reflect on *why*; provide some more thought and potentially explore why it is happening or give some reasoning.
