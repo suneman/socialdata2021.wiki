@@ -5,12 +5,6 @@ This page contains information about the final project.
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. 
 
-Watch a video overview of the project here (from 2020, new one will arrive in due time)
-
-[![Video](https://img.youtube.com/vi/l8yah1L-mh0/0.jpg)](https://www.youtube.com/watch?v=l8yah1L-mh0)
-
-Now let's get down to business with more details in writing. 
-
 ### City Data
 
 Previously, I've limited the projects to be about **city data**, and I still think that's a great choice of data source to work on. Check out some city datasets below. 
